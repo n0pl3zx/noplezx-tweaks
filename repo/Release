@@ -1,9 +1,9 @@
-Origin: DimSa Repo
-Label: DimSa Repo
+Origin: noplezx tweaks
+Label: noplezx tweaks
 Suite: stable
 Version: 1.0
 Codename: stable
-Date: Sun, 20 Dec 2026 16:57:34 GMT
+Date: Sun, 20 Dec 2026 17:03:17 GMT
 Architectures: iphoneos-arm64
 Components: main
 Description: Rootless tweaks for iPhone 6s (palera1n, iOS 15). Sileo/Zebra/Cydia source.

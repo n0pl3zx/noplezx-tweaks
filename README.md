@@ -1,4 +1,4 @@
-# DimSa Repo — репозиторий твиков для Sileo / Zebra (rootless)
+# noplezx tweaks — репозиторий твиков для Sileo / Zebra (rootless)
 
 Репозиторий APT для менеджеров пакетов **Sileo, Zebra, Cydia** под
 **rootless-джейлбрейк**, в первую очередь — **iPhone 6s на iOS 15 (palera1n rootless)**.
@@ -17,7 +17,7 @@
 ## Что уже есть в проекте
 
 ```
-iphone6s-rootless-repo/
+noplezx-tweaks/
 ├── README.md                  ← этот файл
 ├── TWEAK_IDEAS.md             ← 12 идей твиков под iPhone 6s (A9) + сложность/риск
 ├── repo/                      ← ЭТО публикуется на GitHub Pages = адрес репозитория
@@ -29,15 +29,15 @@ iphone6s-rootless-repo/
 ├── tools/
 │   └── generate_repo.py       ← генератор Packages/Release из папки debs/
 └── tweaks/                    ← исходники твиков (Theos, Logos)
-    ├── DimNoDock/             ← убирает фон дока
-    ├── DimVolumeStep/         ← более плавная регулировка громкости
-    └── DimClockSeconds/       ← секунды в статус-баре (экспериментально)
+    ├── NoplezxNoDock/             ← убирает фон дока
+    ├── NoplezxVolumeStep/         ← более плавная регулировка громкости
+    └── NoplezxClockSeconds/       ← секунды в статус-баре (экспериментально)
 ```
 
 ## Как опубликовать репозиторий (GitHub Pages)
 
 ### Вариант А — простой (рекомендуется на старт)
-1. Создай новый репозиторий на GitHub, например `dimsarepo` (имя станет частью адреса).
+1. Создай новый репозиторий на GitHub, например `noplezx-tweaks` (имя станет частью адреса).
 2. Загрузи в него **содержимое папки `repo/`** (не саму папку, а то что внутри:
    `index.html`, `Packages`, `Release`, `Packages.gz`, `debs/...`).
 3. В репозитории: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: main, / (root)** → Save.
@@ -65,10 +65,10 @@ iphone6s-rootless-repo/
 # 1) Поставить Theos (один раз)
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/theos/theos/master/bin/install-theos)"
 
-# 2) Склонировать проект и собрать твик, например DimNoDock
-cd tweaks/DimNoDock
+# 2) Склонировать проект и собрать твик, например NoplezxNoDock
+cd tweaks/NoplezxNoDock
 make clean package      # в корне Theos-проекта, нужен SDK iOS 15+
-# .deb появится в tweaks/DimNoDock/packages/com.dimsa.dimnodock_1.0_iphoneos-arm64.deb
+# .deb появится в tweaks/NoplezxNoDock/packages/com.noplezx.nodock_1.0_iphoneos-arm64.deb
 ```
 
 В `Makefile` каждого твика уже стоит главное для rootless:

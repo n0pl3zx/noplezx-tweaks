@@ -19,8 +19,8 @@ from email.utils import format_datetime
 from pathlib import Path
 
 # --- Настройки репозитория (поменяй под себя) ---
-ORIGIN = "DimSa Repo"
-LABEL = "DimSa Repo"
+ORIGIN = "noplezx tweaks"
+LABEL = "noplezx tweaks"
 SUITE = "stable"
 VERSION = "1.0"
 CODENAME = "stable"

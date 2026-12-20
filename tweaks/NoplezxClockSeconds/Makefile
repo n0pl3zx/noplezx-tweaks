@@ -4,9 +4,9 @@ INSTALL_TARGET_PROCESSES = SpringBoard
 
 include $(THEOS)/makefiles/common.mk
 
-TWEAK_NAME = DimClockSeconds
+TWEAK_NAME = NoplezxClockSeconds
 
-DimClockSeconds_FILES = Tweak.x
-DimClockSeconds_CFLAGS = -fobjc-arc
+NoplezxClockSeconds_FILES = Tweak.x
+NoplezxClockSeconds_CFLAGS = -fobjc-arc
 
 include $(THEOS_MAKE_PATH)/tweak.mk

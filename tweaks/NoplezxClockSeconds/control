@@ -1,9 +1,9 @@
-Package: com.dimsa.dimclockseconds
-Name: DimClockSeconds
+Package: com.noplezx.clockseconds
+Name: NoplezxClockSeconds
 Version: 1.0.0
 Architecture: iphoneos-arm64
 Description: Секунды в часах статус-бара. Rootless, iOS 15. Экспериментально.
-Maintainer: DimSa <dimsa@example.com>
-Author: DimSa
+Maintainer: noplezx <295468571+n0pl3zx@users.noreply.github.com>
+Author: noplezx
 Section: Tweaks
 Depends: firmware (>= 15.0)

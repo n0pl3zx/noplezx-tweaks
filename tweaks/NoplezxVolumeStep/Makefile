@@ -4,9 +4,9 @@ INSTALL_TARGET_PROCESSES = SpringBoard
 
 include $(THEOS)/makefiles/common.mk
 
-TWEAK_NAME = DimNoDock
+TWEAK_NAME = NoplezxVolumeStep
 
-DimNoDock_FILES = Tweak.x
-DimNoDock_CFLAGS = -fobjc-arc
+NoplezxVolumeStep_FILES = Tweak.x
+NoplezxVolumeStep_CFLAGS = -fobjc-arc
 
 include $(THEOS_MAKE_PATH)/tweak.mk
