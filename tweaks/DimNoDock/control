@@ -1,0 +1,9 @@
+Package: com.dimsa.dimnodock
+Name: DimNoDock
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Убирает полупрозрачный фон дока на домашнем экране. Rootless, iOS 15 (iPhone 6s / palera1n).
+Maintainer: DimSa <dimsa@example.com>
+Author: DimSa
+Section: Tweaks
+Depends: firmware (>= 15.0)

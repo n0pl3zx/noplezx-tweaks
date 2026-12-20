@@ -1,0 +1,9 @@
+Package: com.dimsa.dimvolumestep
+Name: DimVolumeStep
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Более плавная регулировка громкости кнопками (в 4 раза мельче шаг). Rootless, iOS 15.
+Maintainer: DimSa <dimsa@example.com>
+Author: DimSa
+Section: Tweaks
+Depends: firmware (>= 15.0)
