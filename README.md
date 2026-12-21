@@ -1,9 +1,9 @@
-# noplezx tweaks — репозиторий твиков для Sileo / Zebra (rootless)
+# noplezx tweaks - репозиторий твиков для Sileo / Zebra (rootless)
 
 Репозиторий APT для менеджеров пакетов **Sileo, Zebra, Cydia** под
-**rootless-джейлбрейк**, в первую очередь — **iPhone 6s на iOS 15 (palera1n rootless)**.
+**rootless-джейлбрейк**, в первую очередь - **iPhone 6s на iOS 15 (palera1n rootless)**.
 
-> ⚠️ **Rootless ≠ rootful — это самое важное:**
+> ⚠️ **Rootless ≠ rootful - это самое важное:**
 >
 > | | Rootful (checkra1n, unc0ver) | Rootless (palera1n rootless, Dopamine) |
 > |---|---|---|
@@ -12,7 +12,7 @@
 > | Совместимость | Твики «сверху» не встанут без пересборки | Этот репозиторий собирает **только rootless** |
 >
 > Перед установкой чужого твика с больших репозиториев (Havoc, Packix...) проверяй,
-> что он именно **rootless**. Если менеджер пишет «architecture mismatch» — это оно.
+> что он именно **rootless**. Если менеджер пишет «architecture mismatch» - это оно.
 
 ## Что уже есть в проекте
 
@@ -36,16 +36,16 @@ noplezx-tweaks/
 
 ## Как опубликовать репозиторий (GitHub Pages)
 
-### Вариант А — простой (рекомендуется на старт)
+### Вариант А - простой (рекомендуется на старт)
 1. Создай новый репозиторий на GitHub, например `noplezx-tweaks` (имя станет частью адреса).
 2. Загрузи в него **содержимое папки `repo/`** (не саму папку, а то что внутри:
    `index.html`, `Packages`, `Release`, `Packages.gz`, `debs/...`).
 3. В репозитории: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: main, / (root)** → Save.
 4. Через минуту адрес репозитория: `https://ТВОЙ_ЮЗЕРНЕЙМ.github.io/ИМЯ_РЕПО/`
 
-### Вариант Б — один репозиторий на всё (исходники + сайт)
+### Вариант Б - один репозиторий на всё (исходники + сайт)
 Положи этот проект целиком в GitHub и включи GitHub Pages через workflow
-`.github/workflows/deploy-repo.yml` (шаблон — в конце этого README), который
+`.github/workflows/deploy-repo.yml` (шаблон - в конце этого README), который
 публикует только подпапку `repo/`.
 
 ## Как добавить адрес в Sileo / Zebra
@@ -59,7 +59,7 @@ noplezx-tweaks/
 
 ## Как собрать свой твик
 
-Нужен **Mac или Linux** (на Windows — WSL2 + Ubuntu). Theos на чистом Windows не работает.
+Нужен **Mac или Linux** (на Windows - WSL2 + Ubuntu). Theos на чистом Windows не работает.
 
 ```bash
 # 1) Поставить Theos (один раз)
@@ -92,7 +92,7 @@ python3 ../../tools/generate_repo.py ../../repo
 3. `git add . && git commit -m "new tweak" && git push`
 4. Подожди ~1 минуту, пока GitHub Pages обновится. В Sileo/Zebra нажми Refresh.
 
-## Если твик не устанавливается — чеклист
+## Если твик не устанавливается - чеклист
 
 1. `Architecture mismatch` → пакет rootful (`iphoneos-arm`), нужен rootless (`iphoneos-arm64`) либо пересборка с `THEOS_PACKAGE_SCHEME = rootless`.
 2. Sileo пишет «cannot install» / ошибка dpkg → открой пакет, посмотри `Depends:` в `control`

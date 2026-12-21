@@ -5,7 +5,7 @@
 Использование:
     python3 tools/generate_repo.py repo
 
-Кладёт .deb файлы в <repo>/debs/, запускает скрипт — и в корне <repo>
+Кладёт .deb файлы в <repo>/debs/, запускает скрипт - и в корне <repo>
 обновляются Packages, Packages.gz и Release с хешами MD5/SHA1/SHA256.
 Без внешних зависимостей (только стандартная библиотека Python 3.9+).
 """
