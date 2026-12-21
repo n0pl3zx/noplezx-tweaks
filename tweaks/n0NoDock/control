@@ -1,8 +1,8 @@
 Package: com.n0.nodock
 Name: n0NoDock
-Version: 1.1.0
+Version: 1.2.0
 Architecture: iphoneos-arm64
-Description: Прозрачный фон дока. Совместим с FloatingDockXVI и Atria. Настройки в Settings. Rootless, iOS 15 (iPhone 6s / palera1n).
+Description: Прозрачный фон дока с настройками в Settings. Совместим с FloatingDockXVI и Atria. Rootless, iOS 15 (iPhone 6s / palera1n).
 Maintainer: noplezx <295468571+n0pl3zx@users.noreply.github.com>
 Author: noplezx
 Section: Tweaks

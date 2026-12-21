@@ -8,6 +8,21 @@ static BOOL n0Enabled(void) {
     return keyExists ? enabled : YES;
 }
 
+static double n0BackgroundAlpha(void) {
+    CFPreferencesAppSynchronize(CFSTR("com.n0.nodock"));
+    double value = 0.0;
+    CFPropertyListRef v = CFPreferencesCopyAppValue(CFSTR("BackgroundAlpha"), CFSTR("com.n0.nodock"));
+    if (v) {
+        if (CFGetTypeID(v) == CFNumberGetTypeID()) {
+            CFNumberGetValue((CFNumberRef)v, kCFNumberDoubleType, &value);
+        }
+        CFRelease(v);
+    }
+    if (value < 0.0) value = 0.0;
+    if (value > 1.0) value = 1.0;
+    return value;
+}
+
 // Прячем фоновые слои дока. Работает и с фонами, которые добавляют другие твики
 // (FloatingDockXVI, Atria), потому что вызывается после их layout.
 static void n0HideDockBackground(UIView *view) {
@@ -28,15 +43,16 @@ static void n0HideDockBackground(UIView *view) {
 
 %hook SBDockView
 - (void)setBackgroundAlpha:(double)alpha {
-    if (n0Enabled()) {
-        %orig(0.0);
-    } else {
+    if (!n0Enabled()) {
         %orig(alpha);
+        return;
     }
+    double configured = n0BackgroundAlpha();
+    %orig(configured >= 0.999 ? alpha : alpha * configured);
 }
 - (void)layoutSubviews {
     %orig;
-    if (n0Enabled()) {
+    if (n0Enabled() && n0BackgroundAlpha() < 0.05) {
         n0HideDockBackground(self);
     }
 }

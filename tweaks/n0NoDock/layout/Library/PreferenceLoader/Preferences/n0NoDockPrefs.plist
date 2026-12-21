@@ -28,9 +28,27 @@
 		</dict>
 		<dict>
 			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>label</key>
+			<string>Непрозрачность фона</string>
+			<key>key</key>
+			<string>BackgroundAlpha</string>
+			<key>default</key>
+			<real>0.0</real>
+			<key>min</key>
+			<real>0.0</real>
+			<key>max</key>
+			<real>1.0</real>
+			<key>showValue</key>
+			<integer>1</integer>
+			<key>defaults</key>
+			<string>com.n0.nodock</string>
+		</dict>
+		<dict>
+			<key>cell</key>
 			<string>PSGroupCell</string>
 			<key>footerText</key>
-			<string>noplezx tweaks · n0pl3zx.github.io/noplezx-tweaks</string>
+			<string>0% - фон полностью прозрачный. noplezx tweaks · n0pl3zx.github.io/noplezx-tweaks</string>
 		</dict>
 	</array>
 </dict>
