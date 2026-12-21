@@ -1,6 +1,6 @@
 Package: com.n0.icons
 Name: n0Icons
-Version: 0.1.0
+Version: 0.1.1
 Architecture: iphoneos-arm64
 Description: Пак иконок n0Icons для iOS 15 (iPhone 6s). Применять через SnowBoard или Iconator.
 Maintainer: noplezx <295468571+n0pl3zx@users.noreply.github.com>
@@ -8,11 +8,11 @@ Author: noplezx
 Section: Themes
 Depends: firmware (>= 15.0)
 Icon: https://n0pl3zx.github.io/noplezx-tweaks/icons/n0Icons.png
-Filename: debs/com.n0.icons_0.1.0_iphoneos-arm64.deb
-Size: 2720496
-MD5sum: bdd8151d20e062874a3bd8f15db98d82
-SHA1: cb7d90a176759a4d712487fb1a722796035c6850
-SHA256: aca8a2537a9736d9a6945e87bd538dc74ca0814bd4b3aed977422ec366e8cc7f
+Filename: debs/com.n0.icons_0.1.1_iphoneos-arm64.deb
+Size: 2720600
+MD5sum: cb6e8aef1a7e3e155aedfe9ce3a8b8d3
+SHA1: 78322146b136245972c29e44b19e8660af43de7f
+SHA256: d6512b9ee543d421255743d9675212ba167772b9b39a86d66dd1c6872b803355
 
 Package: com.n0.nobadges
 Name: n0NoBadges

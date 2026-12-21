@@ -20,7 +20,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "assets" / "icons-src"
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 PKG = "com.n0.icons"
 SCALES = {"2x": 120, "3x": 180}
 
@@ -46,6 +46,17 @@ def ar_entry(name: str, data: bytes) -> bytes:
 def tar_gz(files: dict) -> bytes:
     buf = io.BytesIO()
     with tarfile.open(fileobj=buf, mode="w:gz") as tf:
+        dirs = set()
+        for name in files:
+            parts = name.split("/")
+            for i in range(1, len(parts)):
+                dirs.add("/".join(parts[:i]) + "/")
+        for name in sorted(dirs):
+            ti = tarfile.TarInfo(name)
+            ti.type = tarfile.DIRTYPE
+            ti.mode = 0o755
+            ti.mtime = 0
+            tf.addfile(ti)
         for name, data in files.items():
             ti = tarfile.TarInfo(name)
             ti.size = len(data)
