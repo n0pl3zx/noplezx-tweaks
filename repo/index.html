@@ -11,11 +11,23 @@
   .btn.alt { background: #333; }
   code { background: #eee; padding: .15rem .35rem; border-radius: .3rem; word-break: break-all; }
   small { color: #666; }
+  .auto { border: 2px solid #0071e3; border-radius: .8rem; padding: 1rem; margin: 1rem 0; background: #f0f7ff; }
+  .auto .btn { font-size: 1.15rem; font-weight: 600; padding: .8rem 1.2rem; }
+  ol { margin: .5rem 0; }
 </style>
 </head>
 <body>
   <h1>noplezx tweaks</h1>
   <p>Rootless-твики для iPhone 6s (palera1n, iOS 15). Менеджеры: Sileo, Zebra, Cydia.</p>
+  <div class="auto">
+    <strong>Автодобавление репозитория в 1 тап:</strong>
+    <ol>
+      <li>Нажми кнопку своего менеджера ниже (открыть эту страницу нужно с iPhone).</li>
+      <li>В Sileo/Zebra нажми <b>Add / Добавить</b> — репозиторий сам пропишется в Sources.</li>
+      <li>Дальше новые твики подтягиваются сами после Refresh.</li>
+    </ol>
+    <small>Sileo/Zebra не дают сайту добавлять источник полностью без подтверждения — один тап «Add» в самом менеджере обязателен по безопасности iOS. Но адрес ты руками уже не вводишь.</small>
+  </div>
   <p>
     <a class="btn" href="sileo://source/https://n0pl3zx.github.io/noplezx-tweaks/">Добавить в Sileo</a>
     <a class="btn alt" href="zebra://sources/add/https://n0pl3zx.github.io/noplezx-tweaks/">Добавить в Zebra</a>
