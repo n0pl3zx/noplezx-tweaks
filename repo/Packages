@@ -1,3 +1,20 @@
+Package: com.n0.nobadges
+Name: n0NoBadges
+Description: Убирает красные бейджи уведомлений с иконок. Rootless, iOS 15 (iPhone 6s / palera1n).
+Maintainer: noplezx <295468571+n0pl3zx@users.noreply.github.com>
+Author: noplezx
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Icon: https://n0pl3zx.github.io/noplezx-tweaks/icons/n0NoBadges.png
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 184
+Filename: debs/com.n0.nobadges_1.0.0_iphoneos-arm64.deb
+Size: 3930
+MD5sum: b0b75ca3d1f525501505e8f3bca6ad00
+SHA1: 5209360ea0beaf20f96d06c523109c86a191026c
+SHA256: 8b2a6572dfc5d3efe256aec01826f277d880e883ed690d5af012cd0533f52534
+
 Package: com.n0.nodock
 Name: n0NoDock
 Description: Прозрачный фон дока с настройками в Settings. Совместим с FloatingDockXVI и Atria. Rootless, iOS 15 (iPhone 6s / palera1n).
@@ -11,7 +28,24 @@ Version: 1.2.0
 Installed-Size: 204
 Filename: debs/com.n0.nodock_1.2.0_iphoneos-arm64.deb
 Size: 6546
-MD5sum: 85764526859df08bdf6ea1a55ca5b97a
-SHA1: fb4ba8f828352bcb0a937a58eddee797f44cffe1
-SHA256: dd058257f08dbb324b50253d411ace860c79cf11eeb1322deb7815c4a9911a25
+MD5sum: eba4141f72f1fa758390a367f6e40135
+SHA1: f3771f492d870951d6c7ad8134f82f2506555286
+SHA256: 7ba09d9ea81dab4d6bf5f920b65bc2bae210f6faeb9bb7ecd68f51dc1168146e
+
+Package: com.n0.nolabels
+Name: n0NoLabels
+Description: Убирает подписи под иконками на домашнем экране. Rootless, iOS 15 (iPhone 6s / palera1n).
+Maintainer: noplezx <295468571+n0pl3zx@users.noreply.github.com>
+Author: noplezx
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Icon: https://n0pl3zx.github.io/noplezx-tweaks/icons/n0NoLabels.png
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 184
+Filename: debs/com.n0.nolabels_1.0.0_iphoneos-arm64.deb
+Size: 3934
+MD5sum: ad59db49bea44f29725e9b5e2029b425
+SHA1: 55c6a1647c2f306560c137eca5239d1fab14bde4
+SHA256: a0c1977dc6dc96cb4e38c9ae76f6ec699dc0b8c5dfa3f5151e06c152ef6f9fb8
 

@@ -1,0 +1,10 @@
+Package: com.n0.nobadges
+Name: n0NoBadges
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Убирает красные бейджи уведомлений с иконок. Rootless, iOS 15 (iPhone 6s / palera1n).
+Maintainer: noplezx <295468571+n0pl3zx@users.noreply.github.com>
+Author: noplezx
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Icon: https://n0pl3zx.github.io/noplezx-tweaks/icons/n0NoBadges.png
