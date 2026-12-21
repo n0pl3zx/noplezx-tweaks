@@ -203,6 +203,13 @@
     line-height: 20px;
     color: var(--secondary);
   }
+  .shot {
+    margin: 0 0 32px;
+    border-radius: var(--radius-card);
+    overflow: hidden;
+    border: 1px solid var(--hairline);
+  }
+  .shot img { display: block; width: 100%; height: auto; }
   .pkg-meta {
     font-family: ui-monospace, "SF Mono", Menlo, monospace;
     font-size: 12px;
@@ -233,6 +240,11 @@
       </div>
       <span class="chevron" aria-hidden="true">›</span>
     </div>
+  </div>
+
+  <p class="label">Так это выглядит в Настройках</p>
+  <div class="shot">
+    <img src="shots/settings-preview.png" alt="Страница n0NoDock в Настройках iPhone" width="1240" height="1036">
   </div>
 
   <p class="label">Добавление источника</p>
