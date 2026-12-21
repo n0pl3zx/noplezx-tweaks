@@ -1,5 +1,5 @@
-Package: com.noplezx.volumestep
-Name: NoplezxVolumeStep
+Package: com.n0.volume
+Name: n0Volume
 Version: 1.0.0
 Architecture: iphoneos-arm64
 Description: Более плавная регулировка громкости кнопками (в 4 раза мельче шаг). Rootless, iOS 15.

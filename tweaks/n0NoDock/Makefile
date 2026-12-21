@@ -4,9 +4,9 @@ INSTALL_TARGET_PROCESSES = SpringBoard
 
 include $(THEOS)/makefiles/common.mk
 
-TWEAK_NAME = NoplezxNoDock
+TWEAK_NAME = n0NoDock
 
-NoplezxNoDock_FILES = Tweak.x
-NoplezxNoDock_CFLAGS = -fobjc-arc
+n0NoDock_FILES = Tweak.x
+n0NoDock_CFLAGS = -fobjc-arc
 
 include $(THEOS_MAKE_PATH)/tweak.mk

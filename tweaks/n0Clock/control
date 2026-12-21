@@ -1,5 +1,5 @@
-Package: com.noplezx.clockseconds
-Name: NoplezxClockSeconds
+Package: com.n0.clock
+Name: n0Clock
 Version: 1.0.0
 Architecture: iphoneos-arm64
 Description: Секунды в часах статус-бара. Rootless, iOS 15. Экспериментально.

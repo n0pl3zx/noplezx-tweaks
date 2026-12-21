@@ -1,5 +1,5 @@
-Package: com.noplezx.nodock
-Name: NoplezxNoDock
+Package: com.n0.nodock
+Name: n0NoDock
 Version: 1.0.0
 Architecture: iphoneos-arm64
 Description: Убирает полупрозрачный фон дока на домашнем экране. Rootless, iOS 15 (iPhone 6s / palera1n).

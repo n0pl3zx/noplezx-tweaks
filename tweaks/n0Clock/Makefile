@@ -4,9 +4,9 @@ INSTALL_TARGET_PROCESSES = SpringBoard
 
 include $(THEOS)/makefiles/common.mk
 
-TWEAK_NAME = NoplezxVolumeStep
+TWEAK_NAME = n0Clock
 
-NoplezxVolumeStep_FILES = Tweak.x
-NoplezxVolumeStep_CFLAGS = -fobjc-arc
+n0Clock_FILES = Tweak.x
+n0Clock_CFLAGS = -fobjc-arc
 
 include $(THEOS_MAKE_PATH)/tweak.mk
