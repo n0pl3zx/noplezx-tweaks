@@ -131,6 +131,13 @@
     transition: background-color 160ms var(--ease), transform 160ms var(--ease);
   }
   .btn:active { transform: scale(0.98); }
+  .btn { gap: 8px; }
+  .btn-icon {
+    width: 20px;
+    height: 20px;
+    border-radius: 5px;
+    flex: none;
+  }
   .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   .btn-primary { background: var(--accent); color: #ffffff; }
   .btn-primary:hover { background: #0059b3; }
@@ -231,13 +238,14 @@
   <p class="label">Добавление источника</p>
   <ol class="steps">
     <li><span class="num">1</span><span>Нажми кнопку менеджера ниже</span></li>
-    <li><span class="num">2</span><span>Подтверди Add в Sileo или Zebra</span></li>
+    <li><span class="num">2</span><span>Подтверди добавление в менеджере</span></li>
     <li><span class="num">3</span><span>Новые твики появятся после обновления источников</span></li>
   </ol>
 
   <div class="actions">
-    <a class="btn btn-primary" href="sileo://source/https://n0pl3zx.github.io/noplezx-tweaks/">Добавить в Sileo</a>
-    <a class="btn btn-secondary" href="zebra://sources/add/https://n0pl3zx.github.io/noplezx-tweaks/">Добавить в Zebra</a>
+    <a class="btn btn-primary" href="sileo://source/https://n0pl3zx.github.io/noplezx-tweaks/"><img class="btn-icon" src="icons/sileo.png" alt="" width="20" height="20">Добавить в Sileo</a>
+    <a class="btn btn-secondary" href="zebra://sources/add/https://n0pl3zx.github.io/noplezx-tweaks/"><img class="btn-icon" src="icons/zebra.png" alt="" width="20" height="20">Добавить в Zebra</a>
+    <a class="btn btn-secondary" href="cydia://url/https://cydia.saurik.com/api#?source=https://n0pl3zx.github.io/noplezx-tweaks/"><img class="btn-icon" src="icons/cydia.png" alt="" width="20" height="20">Добавить в Cydia</a>
   </div>
 
   <p class="label">Твики в разработке</p>
