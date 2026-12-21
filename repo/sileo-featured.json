@@ -1,0 +1,13 @@
+{
+  "class": "FeaturedBannersView",
+  "itemSize": "{263, 148}",
+  "itemCornerRadius": 10,
+  "banners": [
+    {
+      "url": "https://n0pl3zx.github.io/noplezx-tweaks/banner.png",
+      "title": "noplezx tweaks",
+      "package": "com.n0.nodock",
+      "hideShadow": "false"
+    }
+  ]
+}

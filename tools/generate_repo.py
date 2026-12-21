@@ -26,7 +26,7 @@ VERSION = "1.0"
 CODENAME = "stable"
 ARCHITECTURES = "iphoneos-arm64"
 COMPONENTS = "main"
-DESCRIPTION = "Rootless tweaks for iPhone 6s (palera1n, iOS 15). Sileo/Zebra/Cydia source."
+DESCRIPTION = "Rootless tweaks for iPhone 6s (iOS 15). Тг: @noplezx · Дс: noplezx"
 # ------------------------------------------------
 
 

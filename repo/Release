@@ -3,19 +3,19 @@ Label: noplezx tweaks
 Suite: stable
 Version: 1.0
 Codename: stable
-Date: Mon, 21 Dec 2026 16:14:26 GMT
+Date: Mon, 21 Dec 2026 16:31:15 GMT
 Architectures: iphoneos-arm64
 Components: main
-Description: Rootless tweaks for iPhone 6s (palera1n, iOS 15). Sileo/Zebra/Cydia source.
+Description: Rootless tweaks for iPhone 6s (iOS 15). Тг: @noplezx · Дс: noplezx
 
 MD5Sum:
- 9ffef0800c8e8f9c0ff34a7c77359b72              604 Packages
- 330e1cb96621d83db3ee095f8a5dcfa3              474 Packages.gz
+ 971c4a7c133065c8d1b94108c314e5c3              710 Packages
+ 3c078cc91a84de2ed0d581147d22263e              540 Packages.gz
 
 SHA1:
- 23798c5994c898e1c3990ed9b70c301ae94f74e5              604 Packages
- e7c93649142b9e5ca5ec0eeb93dee5fdb683df25              474 Packages.gz
+ 7650eaa2faaa9abba59bb4eb46b1355df32d71c0              710 Packages
+ f48c307b04002082c60c71d9f405ba37d97fde61              540 Packages.gz
 
 SHA256:
- ca3b677211539f9b17dcbbe1f1c460cc6cd038c8d53406bfe29a1ac0423b6f59              604 Packages
- 84e60fb37ff398ef435102b0ff725c0f1233986b682d4ce60a69704212c3cd54              474 Packages.gz
+ 51c19c191dc4ffcddac4af9997c2edd71ea6176e136d33390033084a610c3706              710 Packages
+ c1296502f1dd3d6f1da42b74d5c446539bba329aa9bc6d848cfebf9ab464ba3c              540 Packages.gz
