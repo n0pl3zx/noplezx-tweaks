@@ -1,3 +1,19 @@
+Package: com.n0.icons
+Name: n0Icons
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: Пак иконок n0Icons для iOS 15 (iPhone 6s). Применять через SnowBoard или Iconator.
+Maintainer: noplezx <295468571+n0pl3zx@users.noreply.github.com>
+Author: noplezx
+Section: Themes
+Depends: firmware (>= 15.0)
+Icon: https://n0pl3zx.github.io/noplezx-tweaks/icons/n0Icons.png
+Filename: debs/com.n0.icons_0.1.0_iphoneos-arm64.deb
+Size: 2720496
+MD5sum: bdd8151d20e062874a3bd8f15db98d82
+SHA1: cb7d90a176759a4d712487fb1a722796035c6850
+SHA256: aca8a2537a9736d9a6945e87bd538dc74ca0814bd4b3aed977422ec366e8cc7f
+
 Package: com.n0.nobadges
 Name: n0NoBadges
 Description: Убирает красные бейджи уведомлений с иконок. Rootless, iOS 15 (iPhone 6s / palera1n).
