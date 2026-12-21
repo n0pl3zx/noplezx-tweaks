@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>title</key>
-	<string>n0NoDock</string>
+	<string>n0ClearDock</string>
 	<key>items</key>
 	<array>
 		<dict>
@@ -24,7 +24,7 @@
 			<key>default</key>
 			<true/>
 			<key>defaults</key>
-			<string>com.n0.nodock</string>
+			<string>com.n0.cleardock</string>
 		</dict>
 		<dict>
 			<key>cell</key>
@@ -42,7 +42,7 @@
 			<key>showValue</key>
 			<integer>1</integer>
 			<key>defaults</key>
-			<string>com.n0.nodock</string>
+			<string>com.n0.cleardock</string>
 		</dict>
 		<dict>
 			<key>cell</key>

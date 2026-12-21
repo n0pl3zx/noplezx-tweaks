@@ -4,9 +4,9 @@ INSTALL_TARGET_PROCESSES = SpringBoard
 
 include $(THEOS)/makefiles/common.mk
 
-TWEAK_NAME = n0NoBadges
+TWEAK_NAME = n0ClearBadges
 
-n0NoBadges_FILES = Tweak.x
-n0NoBadges_CFLAGS = -fobjc-arc
+n0ClearBadges_FILES = Tweak.x
+n0ClearBadges_CFLAGS = -fobjc-arc
 
 include $(THEOS_MAKE_PATH)/tweak.mk

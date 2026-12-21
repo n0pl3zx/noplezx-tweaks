@@ -1,17 +1,17 @@
 #import <UIKit/UIKit.h>
 
-// Настройки хранятся в com.n0.nodock (страница в Settings).
+// Настройки хранятся в com.n0.cleardock (страница в Settings).
 static BOOL n0Enabled(void) {
-    CFPreferencesAppSynchronize(CFSTR("com.n0.nodock"));
+    CFPreferencesAppSynchronize(CFSTR("com.n0.cleardock"));
     Boolean keyExists = false;
-    Boolean enabled = CFPreferencesGetAppBooleanValue(CFSTR("Enabled"), CFSTR("com.n0.nodock"), &keyExists);
+    Boolean enabled = CFPreferencesGetAppBooleanValue(CFSTR("Enabled"), CFSTR("com.n0.cleardock"), &keyExists);
     return keyExists ? enabled : YES;
 }
 
 static double n0BackgroundAlpha(void) {
-    CFPreferencesAppSynchronize(CFSTR("com.n0.nodock"));
+    CFPreferencesAppSynchronize(CFSTR("com.n0.cleardock"));
     double value = 0.0;
-    CFPropertyListRef v = CFPreferencesCopyAppValue(CFSTR("BackgroundAlpha"), CFSTR("com.n0.nodock"));
+    CFPropertyListRef v = CFPreferencesCopyAppValue(CFSTR("BackgroundAlpha"), CFSTR("com.n0.cleardock"));
     if (v) {
         if (CFGetTypeID(v) == CFNumberGetTypeID()) {
             CFNumberGetValue((CFNumberRef)v, kCFNumberDoubleType, &value);

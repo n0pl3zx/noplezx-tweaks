@@ -4,9 +4,9 @@ INSTALL_TARGET_PROCESSES = SpringBoard
 
 include $(THEOS)/makefiles/common.mk
 
-TWEAK_NAME = n0NoLabels
+TWEAK_NAME = n0ClearLabels
 
-n0NoLabels_FILES = Tweak.x
-n0NoLabels_CFLAGS = -fobjc-arc
+n0ClearLabels_FILES = Tweak.x
+n0ClearLabels_CFLAGS = -fobjc-arc
 
 include $(THEOS_MAKE_PATH)/tweak.mk

@@ -9,11 +9,11 @@
 		<key>cell</key>
 		<string>PSLinkCell</string>
 		<key>detail</key>
-		<string>n0NoDockPrefs.plist</string>
+		<string>n0ClearDockPrefs.plist</string>
 		<key>icon</key>
-		<string>n0NoDock.png</string>
+		<string>n0ClearDock.png</string>
 		<key>label</key>
-		<string>n0NoDock</string>
+		<string>n0ClearDock</string>
 	</dict>
 </dict>
 </plist>

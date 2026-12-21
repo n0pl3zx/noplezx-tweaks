@@ -29,7 +29,7 @@ noplezx-tweaks/
 ├── tools/
 │   └── generate_repo.py       ← генератор Packages/Release из папки debs/
 └── tweaks/                    ← исходники твиков (Theos, Logos)
-    ├── n0NoDock/             ← убирает фон дока
+    ├── n0ClearDock/             ← убирает фон дока
     ├── n0Volume/         ← более плавная регулировка громкости
     └── n0Clock/       ← секунды в статус-баре (экспериментально)
 ```
@@ -65,10 +65,10 @@ noplezx-tweaks/
 # 1) Поставить Theos (один раз)
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/theos/theos/master/bin/install-theos)"
 
-# 2) Склонировать проект и собрать твик, например n0NoDock
-cd tweaks/n0NoDock
+# 2) Склонировать проект и собрать твик, например n0ClearDock
+cd tweaks/n0ClearDock
 make clean package      # в корне Theos-проекта, нужен SDK iOS 15+
-# .deb появится в tweaks/n0NoDock/packages/com.n0.nodock_1.0_iphoneos-arm64.deb
+# .deb появится в tweaks/n0ClearDock/packages/com.n0.cleardock_1.0_iphoneos-arm64.deb
 ```
 
 В `Makefile` каждого твика уже стоит главное для rootless:
