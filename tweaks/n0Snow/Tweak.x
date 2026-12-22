@@ -97,6 +97,7 @@ static double n0Number(NSString *key, double def) {
 @end
 
 static n0SnowView *n0SnowInstance = nil;
+static void n0LogReport(NSString *message);
 
 static void n0AttachSnow(void) {
     if (n0SnowInstance && n0SnowInstance.superview) {
@@ -120,7 +121,10 @@ static void n0AttachSnow(void) {
             if (window) break;
         }
     }
-    if (!window) return;
+    if (!window) {
+        n0LogReport(@"attach: no window yet");
+        return;
+    }
     if (!n0SnowInstance) {
         n0SnowInstance = [[n0SnowView alloc] initWithFrame:window.bounds];
         n0SnowInstance.autoresizingMask = UIViewAutoresizingFlexibleWidth | UIViewAutoresizingFlexibleHeight;
@@ -130,24 +134,41 @@ static void n0AttachSnow(void) {
     [window addSubview:n0SnowInstance];
     [window bringSubviewToFront:n0SnowInstance];
     [n0SnowInstance refreshSettings];
+    n0LogReport([NSString stringWithFormat:@"attached window=%@ bounds=%@ enabled=%d density=%.1f birthRate=%.2f", NSStringFromClass(window.class), NSStringFromCGRect(window.bounds), n0Bool(@"SnowEnabled", YES), n0Number(@"Density", 50.0), n0SnowInstance.cell.birthRate]);
 }
 
-%hook UIApplication
-- (void)applicationDidFinishLaunching:(NSNotification *)notification {
-    %orig;
-    for (int i = 1; i <= 10; i++) {
-        dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(i * 0.5 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
-            n0AttachSnow();
-        });
+static void n0LogReport(NSString *message) {
+    NSString *path = @"/var/mobile/n0snow.log";
+    NSString *line = [NSString stringWithFormat:@"%@ %@\n", [NSDate date], message];
+    NSFileHandle *fh = [NSFileHandle fileHandleForWritingAtPath:path];
+    if (!fh) {
+        [line writeToFile:path atomically:YES encoding:NSUTF8StringEncoding error:nil];
+        return;
     }
+    [fh seekToEndOfFile];
+    [fh writeData:[line dataUsingEncoding:NSUTF8StringEncoding]];
+    [fh closeFile];
 }
-- (void)applicationDidBecomeActive {
-    %orig;
-    dispatch_async(dispatch_get_main_queue(), ^{ n0AttachSnow(); });
-}
-%end
 
 %ctor {
     %init;
-    CFNotificationCenterAddObserver(CFNotificationCenterGetDarwinNotifyCenter(), NULL, (CFNotificationCallback)n0AttachSnow, CFSTR("com.n0.snow/prefsChanged"), NULL, CFNotificationSuspensionBehaviorDeliverImmediately);
+    dispatch_async(dispatch_get_main_queue(), ^{
+        n0LogReport(@"ctor started");
+        for (int i = 1; i <= 60; i++) {
+            dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(i * 1.0 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
+                n0AttachSnow();
+            });
+        }
+        NSNotificationCenter *nc = [NSNotificationCenter defaultCenter];
+        [nc addObserverForName:UIApplicationDidFinishLaunchingNotification object:nil queue:[NSOperationQueue mainQueue] usingBlock:^(NSNotification *n) {
+            n0LogReport(@"didFinishLaunching notification");
+            n0AttachSnow();
+        }];
+        [nc addObserverForName:UIApplicationDidBecomeActiveNotification object:nil queue:[NSOperationQueue mainQueue] usingBlock:^(NSNotification *n) {
+            n0AttachSnow();
+        }];
+        [nc addObserverForName:UIApplicationWillEnterForegroundNotification object:nil queue:[NSOperationQueue mainQueue] usingBlock:^(NSNotification *n) {
+            n0AttachSnow();
+        }];
+    });
 }

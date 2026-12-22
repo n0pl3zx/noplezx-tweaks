@@ -24,11 +24,11 @@ Section: Tweaks
 Depends: firmware (>= 15.0), preferenceloader
 Icon: https://n0pl3zx.github.io/noplezx-tweaks/icons/n0Snow.png
 Architecture: iphoneos-arm64
-Version: 1.0.0
+Version: 1.0.1
 Installed-Size: 388
-Filename: debs/com.n0.snow_1.0.0_iphoneos-arm64.deb
-Size: 15796
-MD5sum: b997510b58ad4a3edd77529dd6b29c03
-SHA1: 1ef9480070be102e7242249b1c36df7f157ba244
-SHA256: c56b1bae4cef02b0b030db375ba16923f335681675242be3877bdd4dc309c233
+Filename: debs/com.n0.snow_1.0.1_iphoneos-arm64.deb
+Size: 17094
+MD5sum: 45e79d16f466d21f2ab3f6cffcc38bba
+SHA1: 1ebf4aadd74ad8bfeb390053f8670f4fa98b1f9b
+SHA256: bc57e381d189e4b7e0a007436216b4f7fde94299b6acceb03f11fe6d6ce2a655
 
