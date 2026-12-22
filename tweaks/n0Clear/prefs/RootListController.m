@@ -30,7 +30,7 @@ extern char **environ;
         [self addSubview:title];
 
         UILabel *subtitle = [[UILabel alloc] initWithFrame:CGRectMake(16, 136, self.bounds.size.width - 32, 22)];
-        subtitle.text = @"Чистый хоумскрин · версия 1.0.0";
+        subtitle.text = @"Чистый хоумскрин · версия 1.0.1";
         subtitle.font = [UIFont systemFontOfSize:14];
         subtitle.textAlignment = NSTextAlignmentCenter;
         subtitle.textColor = [UIColor secondaryLabelColor];

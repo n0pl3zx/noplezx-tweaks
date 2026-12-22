@@ -5,7 +5,7 @@
 	<key>entry</key>
 	<dict>
 		<key>bundle</key>
-		<string>n0ClearPrefs</string>
+		<string>com.n0.clearprefs</string>
 		<key>cell</key>
 		<string>PSLinkCell</string>
 		<key>detail</key>

@@ -1,6 +1,6 @@
 Package: com.n0.clear
 Name: n0Clear
-Version: 1.0.0
+Version: 1.0.1
 Architecture: iphoneos-arm64
 Description: Чистый хоумскрин в одном твике: прозрачный док, без подписей и бейджей. Совместим с FloatingDockXVI и Atria. Настройки в Settings. Rootless, iOS 15.
 Maintainer: noplezx <295468571+n0pl3zx@users.noreply.github.com>

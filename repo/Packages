@@ -7,11 +7,11 @@ Section: Tweaks
 Depends: firmware (>= 15.0), preferenceloader
 Icon: https://n0pl3zx.github.io/noplezx-tweaks/icons/n0Clear.png
 Architecture: iphoneos-arm64
-Version: 1.0.0
-Installed-Size: 388
-Filename: debs/com.n0.clear_1.0.0_iphoneos-arm64.deb
-Size: 14482
-MD5sum: a4c181a6404fba0c032af32b03bb286f
-SHA1: f43d92bc0c5bf3101cb6ba270f12d5a4ef4f1a00
-SHA256: c9343ac2c6ea2316eaec33eb9b5734ad1e1ae1f12215e05c5580a7254459d084
+Version: 1.0.1
+Installed-Size: 392
+Filename: debs/com.n0.clear_1.0.1_iphoneos-arm64.deb
+Size: 14612
+MD5sum: fb876bee23dc5696fd3462cb6a8a1b2b
+SHA1: 1b2ba0143812eb10e1cfb86cb7c96d1ad21c61d0
+SHA256: 2126c1e9532b351f894ed9fa1c197ffac25628e920bf457c083a733e4c1e07f5
 
