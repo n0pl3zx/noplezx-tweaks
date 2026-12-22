@@ -1,0 +1,10 @@
+Package: com.n0.snow
+Name: n0Snow
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Снег на экране SpringBoard. Настройки в Settings: включить, плотность и скорость. Rootless, iOS 15 (iPhone 6s / palera1n).
+Maintainer: noplezx <295468571+n0pl3zx@users.noreply.github.com>
+Author: noplezx
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader
+Icon: https://n0pl3zx.github.io/noplezx-tweaks/icons/n0Snow.png

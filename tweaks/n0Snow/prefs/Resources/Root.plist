@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>title</key>
+	<string>n0Snow</string>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Снег</string>
+			<key>footerText</key>
+			<string>Снег идёт поверх рабочего стола. Изменения подхватываются без перезагрузки, снег в открытых приложениях не появляется.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Включено</string>
+			<key>key</key>
+			<string>SnowEnabled</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.n0.snow</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>label</key>
+			<string>Плотность снега</string>
+			<key>key</key>
+			<string>Density</string>
+			<key>default</key>
+			<real>50.0</real>
+			<key>min</key>
+			<real>0.0</real>
+			<key>max</key>
+			<real>100.0</real>
+			<key>showValue</key>
+			<integer>1</integer>
+			<key>defaults</key>
+			<string>com.n0.snow</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>label</key>
+			<string>Скорость падения</string>
+			<key>key</key>
+			<string>Speed</string>
+			<key>default</key>
+			<real>100.0</real>
+			<key>min</key>
+			<real>0.0</real>
+			<key>max</key>
+			<real>300.0</real>
+			<key>showValue</key>
+			<integer>1</integer>
+			<key>defaults</key>
+			<string>com.n0.snow</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>noplezx tweaks · n0pl3zx.github.io/noplezx-tweaks</string>
+		</dict>
+	</array>
+</dict>
+</plist>

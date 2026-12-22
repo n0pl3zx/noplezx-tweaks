@@ -15,3 +15,20 @@ MD5sum: fb876bee23dc5696fd3462cb6a8a1b2b
 SHA1: 1b2ba0143812eb10e1cfb86cb7c96d1ad21c61d0
 SHA256: 2126c1e9532b351f894ed9fa1c197ffac25628e920bf457c083a733e4c1e07f5
 
+Package: com.n0.snow
+Name: n0Snow
+Description: Снег на экране SpringBoard. Настройки в Settings: включить, плотность и скорость. Rootless, iOS 15 (iPhone 6s / palera1n).
+Maintainer: noplezx <295468571+n0pl3zx@users.noreply.github.com>
+Author: noplezx
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader
+Icon: https://n0pl3zx.github.io/noplezx-tweaks/icons/n0Snow.png
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 388
+Filename: debs/com.n0.snow_1.0.0_iphoneos-arm64.deb
+Size: 15796
+MD5sum: b997510b58ad4a3edd77529dd6b29c03
+SHA1: 1ef9480070be102e7242249b1c36df7f157ba244
+SHA256: c56b1bae4cef02b0b030db375ba16923f335681675242be3877bdd4dc309c233
+
