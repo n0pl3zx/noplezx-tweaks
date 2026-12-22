@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>title</key>
+	<string>n0Clear</string>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Док</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Прозрачный док</string>
+			<key>key</key>
+			<string>DockEnabled</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.n0.clear</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>label</key>
+			<string>Непрозрачность фона дока</string>
+			<key>key</key>
+			<string>DockAlpha</string>
+			<key>default</key>
+			<real>0.0</real>
+			<key>min</key>
+			<real>0.0</real>
+			<key>max</key>
+			<real>1.0</real>
+			<key>showValue</key>
+			<integer>1</integer>
+			<key>defaults</key>
+			<string>com.n0.clear</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Иконки</string>
+			<key>footerText</key>
+			<string>Работает вместе с FloatingDockXVI и Atria.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Скрыть подписи</string>
+			<key>key</key>
+			<string>HideLabels</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.n0.clear</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Скрыть бейджи</string>
+			<key>key</key>
+			<string>HideBadges</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.n0.clear</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Respring</string>
+			<key>action</key>
+			<string>respring</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>noplezx tweaks · n0pl3zx.github.io/noplezx-tweaks</string>
+		</dict>
+	</array>
+</dict>
+</plist>

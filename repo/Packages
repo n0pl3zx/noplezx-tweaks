@@ -1,67 +1,17 @@
-Package: com.n0.clearbadges
-Name: n0ClearBadges
-Description: Убирает красные бейджи уведомлений с иконок. Rootless, iOS 15 (iPhone 6s / palera1n).
-Maintainer: noplezx <295468571+n0pl3zx@users.noreply.github.com>
-Author: noplezx
-Section: Tweaks
-Depends: firmware (>= 15.0)
-Icon: https://n0pl3zx.github.io/noplezx-tweaks/icons/n0ClearBadges.png
-Architecture: iphoneos-arm64
-Version: 1.0.0
-Installed-Size: 184
-Filename: debs/com.n0.clearbadges_1.0.0_iphoneos-arm64.deb
-Size: 3940
-MD5sum: 8546955afcfa8882172e129df759aa54
-SHA1: eccdfbcf49b39b7ffb9f4dd14ecde374efc72815
-SHA256: 28f6bf93bdade6aab5ca71280f31105b4def7700bb23a9a2e326c89704f44f06
-
-Package: com.n0.cleardock
-Name: n0ClearDock
-Description: Прозрачный фон дока с настройками в Settings. Совместим с FloatingDockXVI и Atria. Rootless, iOS 15 (iPhone 6s / palera1n).
+Package: com.n0.clear
+Name: n0Clear
+Description: Чистый хоумскрин в одном твике: прозрачный док, без подписей и бейджей. Совместим с FloatingDockXVI и Atria. Настройки в Settings. Rootless, iOS 15.
 Maintainer: noplezx <295468571+n0pl3zx@users.noreply.github.com>
 Author: noplezx
 Section: Tweaks
 Depends: firmware (>= 15.0), preferenceloader
-Icon: https://n0pl3zx.github.io/noplezx-tweaks/icons/n0ClearDock.png
-Architecture: iphoneos-arm64
-Version: 1.2.0
-Installed-Size: 204
-Filename: debs/com.n0.cleardock_1.2.0_iphoneos-arm64.deb
-Size: 6552
-MD5sum: e1172459fcfbc036c126c74210aed7e6
-SHA1: c2380df76546f00fb955f247d62314ccbefa831d
-SHA256: fc132141ad9561634981a20556f5d95c4b790757680b44ed54e4dfdfa164b38a
-
-Package: com.n0.clearlabels
-Name: n0ClearLabels
-Description: Убирает подписи под иконками на домашнем экране. Rootless, iOS 15 (iPhone 6s / palera1n).
-Maintainer: noplezx <295468571+n0pl3zx@users.noreply.github.com>
-Author: noplezx
-Section: Tweaks
-Depends: firmware (>= 15.0)
-Icon: https://n0pl3zx.github.io/noplezx-tweaks/icons/n0ClearLabels.png
+Icon: https://n0pl3zx.github.io/noplezx-tweaks/icons/n0Clear.png
 Architecture: iphoneos-arm64
 Version: 1.0.0
-Installed-Size: 184
-Filename: debs/com.n0.clearlabels_1.0.0_iphoneos-arm64.deb
-Size: 3946
-MD5sum: 11806093c01e4b73cb6c244b72bf7855
-SHA1: d4d21812f9c7694648b2f108afdd08d2d2f1f8f8
-SHA256: f0bd8e47555940cf136da4c3e550139eb499772114507d5ac1e9cc57fb42cd12
-
-Package: com.n0.icons
-Name: n0Icons
-Version: 0.1.1
-Architecture: iphoneos-arm64
-Description: Пак иконок n0Icons для iOS 15 (iPhone 6s). Применять через SnowBoard или Iconator.
-Maintainer: noplezx <295468571+n0pl3zx@users.noreply.github.com>
-Author: noplezx
-Section: Themes
-Depends: firmware (>= 15.0)
-Icon: https://n0pl3zx.github.io/noplezx-tweaks/icons/n0Icons.png
-Filename: debs/com.n0.icons_0.1.1_iphoneos-arm64.deb
-Size: 2720600
-MD5sum: cb6e8aef1a7e3e155aedfe9ce3a8b8d3
-SHA1: 78322146b136245972c29e44b19e8660af43de7f
-SHA256: d6512b9ee543d421255743d9675212ba167772b9b39a86d66dd1c6872b803355
+Installed-Size: 388
+Filename: debs/com.n0.clear_1.0.0_iphoneos-arm64.deb
+Size: 14482
+MD5sum: a4c181a6404fba0c032af32b03bb286f
+SHA1: f43d92bc0c5bf3101cb6ba270f12d5a4ef4f1a00
+SHA256: c9343ac2c6ea2316eaec33eb9b5734ad1e1ae1f12215e05c5580a7254459d084
 

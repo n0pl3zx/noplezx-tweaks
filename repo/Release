@@ -3,19 +3,19 @@ Label: noplezx tweaks
 Suite: stable
 Version: 1.0
 Codename: stable
-Date: Mon, 21 Dec 2026 18:02:49 GMT
+Date: Tue, 22 Dec 2026 15:06:31 GMT
 Architectures: iphoneos-arm64
 Components: main
 Description: Rootless tweaks for iPhone 6s (iOS 15). Тг: @noplezx · Дс: noplezx
 
 MD5Sum:
- c7193dea6648ee294227a71989fe2b3c             2713 Packages
- 15c4d777b130a8ac5e6923422873562a             1110 Packages.gz
+ ea9bfa267ca30339bf69c42947e6c171              776 Packages
+ 238f27875cb4e6ed95a6e1ca0799df97              582 Packages.gz
 
 SHA1:
- 54211fa12a4763a8b948fdba4217c20560a3d95a             2713 Packages
- 482a2d17d0ae6a7bcee5c7ea96105f07c7d691ee             1110 Packages.gz
+ c54c685bbd9ad572e274b9f5d0d4263941c705c2              776 Packages
+ 06ab6bc8155b576e461d6160c1579ed5d9ad9c75              582 Packages.gz
 
 SHA256:
- f0a96a4afe599a20e836e84f982076d5c72068a91bc1a9fe86cbf2644d9d0475             2713 Packages
- 16f749a35f3a8d70b3d2c96b8d3f327c47cd56d4a59a9fd88bad4c3358584c87             1110 Packages.gz
+ 1d63cff031d28889d3ef0eb3267f72a5b987ae9219e9350492eb773c1d07971c              776 Packages
+ 40e3f348fd90cc88a3af2dc04bc0d2ccf0a4e8437cfbff18c00cb6ab81cfe616              582 Packages.gz
